@@ -1,108 +1,66 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Payment Information</title>
-    <link
-      href="https://fonts.googleapis.com/css?family=Roboto:400,500,700"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    />
-  </head>
-  <body class="bg-light py-5">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-12 col-md-8 col-lg-6">
-          <div class="bg-white rounded p-4 shadow-sm mb-4">
-            <h1 class="fw-bold mb-4">Payment </h1>
 
-            <form class="js-payment-form">
-              <div class="mb-3">
-                <label
-                  class="form-label text-uppercase small fw-semibold text-secondary"
-                  for="cardNumber"
-                  >Card Number</label
-                >
-                <input
-                  type="text"
-                  id="cardNumber"
-                  class="form-control js-card-number"
-                  placeholder="•••• •••• •••• ••••"
-                  maxlength="19"
-                  autocomplete="off"
-                />
-              </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Information</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <div class="bg-white rounded p-4 shadow-sm mb-4">
+          <h1 class="fw-bold mb-4">Payment</h1>
 
-              <div class="mb-3">
-                <label
-                  class="form-label text-uppercase small fw-semibold text-secondary"
-                  for="cardHolder"
-                  >Card Holder</label
-                >
-                <input
-                  type="text"
-                  id="cardHolder"
-                  class="form-control js-card-holder"
-                  placeholder="Michael Jordan"
-                  autocomplete="off"
-                />
-              </div>
-
-              <div class="row g-3 mb-3">
-                <div class="col-6">
-                  <label
-                    class="form-label text-uppercase small fw-semibold text-secondary"
-                    for="expDate"
-                    >Exp. Date</label
-                  >
-                  <input
-                    type="text"
-                    id="expDate"
-                    class="form-control js-exp-date"
-                    placeholder="03/19"
-                    maxlength="5"
-                    autocomplete="off"
-                  />
-                </div>
-                <div class="col-6">
-                  <label
-                    class="form-label text-uppercase small fw-semibold text-secondary"
-                    for="cvc"
-                    >CVC</label
-                  >
-                  <input
-                    type="password"
-                    id="cvc"
-                    class="form-control js-cvc"
-                    placeholder="•••"
-                    maxlength="3"
-                    autocomplete="off"
-                  />
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-primary w-100">
-                Submit Payment
-              </button>
-            </form>
-          </div>
-
-          <div class="bg-white rounded p-4 shadow-sm">
-            <h2 class="fw-bold mb-3">Database</h2>
-            <div class="js-database-output">
-              <p class="text-secondary">
-              </p>
+          <form class="js_pay-form">
+            <div class="mb-3">
+              <label class="form-label text-uppercase small fw-semibold text-secondary" for="cardNumber">Card
+                Number</label>
+              <input type="text" id="cardNumber" class="form-control js_cards-num" placeholder="•••• •••• •••• ••••"
+                maxlength="19" autocomplete="off" />
             </div>
+
+            <div class="mb-3">
+              <label class="form-label text-uppercase small fw-semibold text-secondary" for="cardHolder">Card
+                Holder</label>
+              <input type="text" id="cardHolder" class="form-control js_cards-holders" placeholder="Michael Jordan"
+                autocomplete="off" />
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label class="form-label text-uppercase small fw-semibold text-secondary" for="expDate">Exp.
+                  Date</label>
+                  <input type="text" id="expDate" class="form-control js_exports-date" placeholder="03/19" maxlength="5"
+                  autocomplete="off" />
+              </div>
+              <div class="col-6">
+                <label class="form-label text-uppercase small fw-semibold text-secondary" for="cvc">CVC</label>
+                <input type="password" id="cvc" class="form-control js_cvc" placeholder="•••" maxlength="3"
+                  autocomplete="off" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+              Submit Payment
+            </button>
+          </form>
+        </div>
+
+        <div class="bg-white rounded p-4 shadow-sm">
+          <h2 class="fw-bold mb-3"> Project By Mr.khasen </h2>
+          <div class="js_database-care">
+            <p class="text-secondary"></p>
           </div>
         </div>
       </div>
     </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="./js/main.js"></script>
-  </body>
 </html>
