@@ -1,4 +1,3 @@
-
 const database = [];
 
 const form = document.querySelector('.js_pay-form');
@@ -8,6 +7,13 @@ const inputExp = document.querySelector('.js_exports-date');
 const inputCvc = document.querySelector('.js_cvc');
 const output = document.querySelector('.js_database-care');
 
+const successMsg = document.getElementById("successMsg");
+const completeBtn = document.getElementById("submitBtn");
+
+completeBtn.addEventListener("click", function () {
+  form.dispatchEvent(new Event("submit"));
+});
+
 form.addEventListener('submit', function (e) {
   e.preventDefault();
 
@@ -15,6 +21,15 @@ form.addEventListener('submit', function (e) {
   const name = inputName.value.trim();
   const exp = inputExp.value.trim();
   const cvc = inputCvc.value.trim();
+
+
+  if (number === "" || name === "" || exp === "" || cvc === "") {
+    successMsg.classList.add("d-none");
+    alert("Fill all fields!");
+    return;
+  }
+
+  successMsg.classList.remove("d-none");
 
   database.push({
     number: number,
@@ -34,12 +49,8 @@ form.addEventListener('submit', function (e) {
 function showDatabase() {
   output.innerHTML = '';
 
-  // siklar
-
   for (let i = 0; i < database.length; i++) {
     const r = database[i];
-
-    // createElementlar
 
     const elList = document.createElement('ul');
     const elNum = document.createElement('li');
@@ -47,15 +58,10 @@ function showDatabase() {
     const elExp = document.createElement('li');
     const elCvc = document.createElement('li');
 
-
-    // textContentlar
-
     elNum.textContent = 'NUMBER: ' + r.number;
     elName.textContent = 'NAME: ' + r.name;
     elExp.textContent = 'EXP: ' + r.exp;
     elCvc.textContent = 'CVC: ' + r.cvc;
-
-    // appendChildlar
 
     elList.appendChild(elNum);
     elList.appendChild(elName);
